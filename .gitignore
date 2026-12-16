@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+runs/
+chains_previous/
+# chains of new fits stay local; the four PB-03 chains are tracked
+chains/*
+!chains/chain_IG110_R10.npy
+!chains/lnp_IG110_R10.npy
+!chains/chain_A3_R5.npy
+!chains/lnp_A3_R5.npy
+!chains/chain_A3_R50.npy
+!chains/lnp_A3_R50.npy
+!chains/chain_Causey_A.npy
+!chains/lnp_Causey_A.npy

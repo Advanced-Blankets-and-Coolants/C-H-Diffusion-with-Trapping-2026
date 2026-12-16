@@ -1,0 +1,22 @@
+{
+ "name": "example_IG110_whatif_trap1",
+ "comment": "What-if: IG-110 isotherm at 973 K (pressure steps of Wu et al. 2020) with the IG-110 best-fit parameters but 50 appm of Trap 1 sites (e.g. after irradiation). Explicit material and parameters, no fitted posterior.",
+ "material": {
+  "R": 1e-05,
+  "D0": 0.0004745,
+  "porosity": 0.223,
+  "rho_bulk": 1770
+ },
+ "parameters": {
+  "ET": 2.2,
+  "dHS_H2": 0.517,
+  "phi1_appm": 50.0,
+  "phi2_appm": 134.9,
+  "DH1": -4.682,
+  "DH2": -2.1
+ },
+ "mode": "sequential",
+ "dt": 1,
+ "steps_csv": "data/IG110.csv",
+ "x_axis": "P"
+}

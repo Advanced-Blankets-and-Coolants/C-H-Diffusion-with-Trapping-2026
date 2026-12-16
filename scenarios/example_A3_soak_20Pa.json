@@ -1,0 +1,66 @@
+{
+ "name": "example_A3_soak_20Pa",
+ "comment": "A3 graphite matrix (fit of Wu et al. 2020, 10-um grains) held at 20 Pa H2 and 973 K for 30 days, with the posterior uncertainty of the fit propagated. Same temperature as the fitted data: see GUIDE.md Section 6 before changing T.",
+ "setup": "setups/setup_A3_R5.json",
+ "parameters": "posterior",
+ "n_draws": 100,
+ "mode": "sequential",
+ "dt": 10,
+ "steps": [
+  {
+   "P": 20,
+   "T": 973,
+   "t": 3600
+  },
+  {
+   "P": 20,
+   "T": 973,
+   "t": 7200
+  },
+  {
+   "P": 20,
+   "T": 973,
+   "t": 10800
+  },
+  {
+   "P": 20,
+   "T": 973,
+   "t": 21600
+  },
+  {
+   "P": 20,
+   "T": 973,
+   "t": 43200
+  },
+  {
+   "P": 20,
+   "T": 973,
+   "t": 86400
+  },
+  {
+   "P": 20,
+   "T": 973,
+   "t": 86400
+  },
+  {
+   "P": 20,
+   "T": 973,
+   "t": 172800
+  },
+  {
+   "P": 20,
+   "T": 973,
+   "t": 259200
+  },
+  {
+   "P": 20,
+   "T": 973,
+   "t": 604800
+  },
+  {
+   "P": 20,
+   "T": 973,
+   "t": 1209600
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "tag": "example_POCO",
+ "comment": "Example fit: POCO AXF-5Q retention of Causey et al. 1986, one fresh sample per temperature (mode independent) and noise with an absolute floor (mixed).",
+ "data": "data/Causey1986.csv",
+ "mode": "independent",
+ "noise": "mixed",
+ "dt": 10.0,
+ "R": 5e-06,
+ "D0": 9.3e-05,
+ "porosity": 0.2,
+ "rho_bulk": 1830.0,
+ "walkers": 32,
+ "seed": 29,
+ "ranges": {
+  "ET": [
+   1,
+   3
+  ],
+  "dHS_H2": [
+   0.5,
+   4.5
+  ],
+  "phi1_appm": [
+   0.1,
+   700
+  ],
+  "phi2_appm": [
+   0.1,
+   700
+  ],
+  "DH1": [
+   -4.8,
+   -4.2
+  ],
+  "DH2": [
+   -2.7,
+   -2.1
+  ],
+  "s_pct": [
+   0.5,
+   50
+  ],
+  "a_appm": [
+   0.01,
+   3.0
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+type: software
+title: "Code and data for: Diffusion-with-Trapping Model for Hydrogen Uptake in Graphite with Two Types of Trapping Sites and Bayesian Parameter Estimation"
+authors:
+  - family-names: Liu
+    given-names: James
+    affiliation: "Department of Nuclear, Plasma, and Radiological Engineering, University of Illinois Urbana-Champaign, Urbana, IL 61801, USA"
+  - family-names: Bhat
+    given-names: Amit
+    affiliation: "Department of Applied Mathematics, University of Florida, Gainesville, FL 32611, USA"
+    orcid: "https://orcid.org/0009-0000-6443-1545"
+  - family-names: Vergari
+    given-names: Lorenzo
+    affiliation: "Department of Nuclear, Plasma, and Radiological Engineering, University of Illinois Urbana-Champaign, Urbana, IL 61801, USA"
+    email: vergari@illinois.edu
+    orcid: "https://orcid.org/0000-0002-7548-9678"
+abstract: "Two-site diffusion-with-trapping model of hydrogen uptake in graphite, with Bayesian parameter estimation by Markov chain Monte Carlo. Includes the code, input data, settings, posterior samples and scripts that reproduce the results, tables and figures of the article (adsorption isotherms of IG-110 and A3 at 700 °C; POCO AXF-5Q at 700–1500 °C and 0.66 Pa), and general tools to simulate new scenarios and fit new data."
+keywords:
+  - graphite
+  - hydrogen
+  - tritium
+  - diffusion with trapping
+  - Bayesian inference
+  - MCMC
+license: MIT
+repository-code: "https://github.com/Advanced-Blankets-and-Coolants/C-H-Diffusion-with-Trapping-2026"

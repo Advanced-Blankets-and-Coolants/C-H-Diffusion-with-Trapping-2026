@@ -1,0 +1,44 @@
+{
+ "tag": "example_A3",
+ "comment": "Example fit: the A3 isotherm of Wu et al. 2020 with the PB-03 settings (10-um grains). Copy this file, change tag, data, material and ranges for a new data set.",
+ "data": "data/A3.csv",
+ "mode": "sequential",
+ "noise": "relative",
+ "dt": 4.0,
+ "R": 5e-06,
+ "D0": 4e-06,
+ "porosity": 0.25,
+ "rho_bulk": 1700.0,
+ "walkers": 28,
+ "seed": 29,
+ "ranges": {
+  "ET": [
+   1,
+   3
+  ],
+  "dHS_H2": [
+   0.5,
+   4.5
+  ],
+  "phi1_appm": [
+   0.1,
+   700
+  ],
+  "phi2_appm": [
+   0.1,
+   700
+  ],
+  "DH1": [
+   -4.8,
+   -4.2
+  ],
+  "DH2": [
+   -2.7,
+   -2.1
+  ],
+  "s_pct": [
+   0.5,
+   30
+  ]
+ }
+}
