@@ -5,7 +5,7 @@ This guide explains how to use the model code of the article "Diffusion-with-Tra
 - **Simulate a scenario:** predict hydrogen (tritium) uptake or release in graphite for any sequence of pressures, temperatures and durations. You can use parameters you choose, the best fit of an existing data set, or the full posterior of a fit, which propagates its uncertainty.
 - **Fit data:** estimate the model parameters from measured uptake (isotherms, isobars, time series) by Bayesian inference, then check convergence and see which parameters the data constrain.
 
-Section 8 gives the steps as checklists. Everything here was run and checked on 2026-12-16.
+Section 8 gives the steps as checklists.
 
 | I want to... | Command (run from the package's top folder, the one that holds `run_all.py`) | Section |
 |---|---|---|
